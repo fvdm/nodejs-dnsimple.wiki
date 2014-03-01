@@ -1,3 +1,5 @@
+Below are examples of return data you can expect from these methods.
+
 ## domains.list
 
 ## domains.findByRegex
