@@ -88,9 +88,7 @@ dnsimple.domains.delete( 'mydomain.tld', console.log )
 
 Success
 
-```js
-{}
-```
+`{}`
 
 Error
 
@@ -114,8 +112,10 @@ Success
 
 Error
 
+```js
 { [Error: HTTP error]
   code: 404,
   data: 
    { message: 'Domain `example.net\' not found',
      error: 'Domain `example.net\' not found' } }
+```
