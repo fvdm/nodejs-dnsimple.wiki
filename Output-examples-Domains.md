@@ -43,6 +43,7 @@ Below are examples of return data you can expect from these methods.
     expires_at: null,
     name_server_status: null,
     'private_whois?': false } ]
+```
 
 ## domains.findByRegex
 
