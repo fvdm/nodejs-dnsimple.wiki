@@ -1,60 +1,121 @@
 Below are examples of return data you can expect from these methods.
 
+### DomainObject
+
+When below `DomainObject` is mentioned, it looks like the one below.
+It is passed through directly from the API.
+
+```js
+{ id: 1111,
+  user_id: 432,
+  registrant_id: null,
+  name: 'example.net',
+  unicode_name: 'example.net',
+  token: 'uwakVhw4AB4ibbn4_gv',
+  state: 'hosted',
+  language: null,
+  lockable: true,
+  auto_renew: false,
+  whois_protected: false,
+  record_count: 13,
+  service_count: 0,
+  expires_on: null,
+  created_at: '2012-08-04T14:31:10.058Z',
+  updated_at: '2013-12-23T15:24:50.250Z',
+  parsed_expiration_date: null,
+  expires_at: null,
+  name_server_status: null,
+  'private_whois?': false }
+```
+
 ## domains.list
 
 ```js
-[ { id: 1111,
-    user_id: 432,
-    registrant_id: null,
-    name: 'example.net',
-    unicode_name: 'example.net',
-    token: 'uwakVhw4AB4ibbn4_gv',
-    state: 'hosted',
-    language: null,
-    lockable: true,
-    auto_renew: false,
-    whois_protected: false,
-    record_count: 13,
-    service_count: 0,
-    expires_on: null,
-    created_at: '2012-08-04T14:31:10.058Z',
-    updated_at: '2013-12-23T15:24:50.250Z',
-    parsed_expiration_date: null,
-    expires_at: null,
-    name_server_status: null,
-    'private_whois?': false },
-  { id: 2222,
-    user_id: 432,
-    registrant_id: null,
-    name: 'example.com',
-    unicode_name: 'example.com',
-    token: '4571c8873e3f2a08f',
-    state: 'hosted',
-    language: null,
-    lockable: true,
-    auto_renew: false,
-    whois_protected: false,
-    record_count: 15,
-    service_count: 0,
-    expires_on: null,
-    created_at: '2013-06-03T20:31:22.183Z',
-    updated_at: '2014-05-07T04:11:18.706Z',
-    parsed_expiration_date: null,
-    expires_at: null,
-    name_server_status: null,
-    'private_whois?': false } ]
+dnsimple.domains.list( console.log )
+```
+
+```js
+[ DomainObject,
+  DomainObject ]
 ```
 
 ## domains.findByRegex
 
+```js
+dnsimple.domains.findByRegex( '\.com$', console.log )
+```
+
+```js
+[ DomainObject,
+  DomainObject ]
+```
+
 ## domains.show
+
+```js
+dnsimple.domains.show( 'example.net', console.log )
+```
 
 ## domains.add
 
+```js
+dnsimple.domains.add( 'mydomain.net', console.log )
+```
+
+Success
+
+`DomainObject`
+
+Error
+
+```js
+{ [Error: HTTP error]
+  code: 400,
+  data: { errors: { name: [ 'has already been taken' ] } } }
+```
+
+```js
+{ [Error: HTTP error]
+  code: 400,
+  data: { errors: { name: [ 'is an invalid domain' ] } } }
+```
+
 ## domains.delete
+
+```js
+dnsimple.domains.delete( 'mydomain.tld', console.log )
+```
+
+Success
+
+```js
+{}
+```
+
+Error
+
+```js
+{ [Error: HTTP error]
+  code: 404,
+  data: 
+   { message: 'Domain `example.net\' not found',
+     error: 'Domain `example.net\' not found' } }
+```
 
 ## domains.resetToken
 
-## domains.push
+```js
+dnsimple.domains.resetToken( 'example.net', console.log )
+```
 
-## domains.vanitynameservers
+Success
+
+`DomainObject`
+
+Error
+
+{ [Error: HTTP error]
+  code: 404,
+  data: 
+   { message: 'Domain `example.net\' not found',
+     error: 'Domain `example.net\' not found' } }
