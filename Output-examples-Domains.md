@@ -7,7 +7,7 @@ Below are examples of return data you can expect from these methods.
     user_id: 432,
     registrant_id: null,
     name: 'example.net',
-    unicode_name: 'example.net
+    unicode_name: 'example.net',
     token: 'uwakVhw4AB4ibbn4_gv',
     state: 'hosted',
     language: null,
