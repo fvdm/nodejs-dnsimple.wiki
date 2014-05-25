@@ -26,7 +26,7 @@ Below are examples of return data you can expect from these methods.
   { id: 2222,
     user_id: 432,
     registrant_id: null,
-    name: 'example.com
+    name: 'example.com',
     unicode_name: 'example.com',
     token: '4571c8873e3f2a08f',
     state: 'hosted',
