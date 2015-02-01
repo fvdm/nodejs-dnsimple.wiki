@@ -1,4 +1,4 @@
-* **API docs: http://developer.dnsimple.com/domains/**
+> **API docs: http://developer.dnsimple.com/domains/**
 
 Add a domain
 ------------
