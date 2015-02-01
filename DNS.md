@@ -1,4 +1,4 @@
-* **API docs: http://developer.dnsimple.com/domains/records/**
+> **API docs: http://developer.dnsimple.com/domains/records/**
 
 Add a record
 ------------
