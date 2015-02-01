@@ -4,7 +4,7 @@ Add a record
 ------------
 
 ```js
-var record = {
+var input = {
   record: {
     name: 'office',
     record_type: 'A',
@@ -12,7 +12,7 @@ var record = {
   }
 };
 
-dnsimple ('POST', '/domains/two.com/records', record, function (err, data) {
+dnsimple ('POST', '/domains/two.com/records', input, function (err, data) {
   if (err) { return console.log (err); }
   console.log ('Record \'%s\' created for %s', data.record.name, data.record.domain_id);
 });
