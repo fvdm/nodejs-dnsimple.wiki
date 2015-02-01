@@ -7,3 +7,4 @@ Welcome to the nodejs-dnsimple wiki!
 ### Examples:
 
 * [Domains](https://github.com/fvdm/nodejs-dnsimple/wiki/Domains)
+* [DNS records](https://github.com/fvdm/nodejs-dnsimple/wiki/DNS)
