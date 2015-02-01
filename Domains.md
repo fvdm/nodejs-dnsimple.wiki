@@ -1,3 +1,5 @@
+http://developer.dnsimple.com/domains/
+
 Add a domain
 ------------
 
