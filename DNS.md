@@ -1,3 +1,5 @@
+* **API docs: http://developer.dnsimple.com/domains/records/**
+
 Add a record
 ------------
 
@@ -15,4 +17,3 @@ dnsimple ('POST', '/domains/two.com/records', record, function (err, data) {
   console.log ('Record \'%s\' created for %s', data.record.name, data.record.domain_id);
 });
 ```
-
