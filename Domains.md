@@ -9,6 +9,18 @@ dnsimple ('POST', '/domains', input, function (err, data) {
 });
 ```
 
+List domains
+------------
+
+```js
+dnsimple ('GET', '/domains', function (err, data) {
+  if (err) { return console.log (err); }
+  data.forEach (function (res) {
+    console.log ('%s - %s records', res.domain.name, res.domain.record_count);
+  });
+});
+```
+
 Register domain
 ---------------
 
