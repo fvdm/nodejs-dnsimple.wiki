@@ -1,5 +1,11 @@
 > **API docs: http://developer.dnsimple.com/domains/**
 
+* [Add a domain](#add-a-domain)
+* [List domain](#list-domain)
+* [Register domain](#register-domain)
+* [Delete domain](#delete-domain)
+* [Import zone file](#import-zone-file)
+
 Add a domain
 ------------
 
