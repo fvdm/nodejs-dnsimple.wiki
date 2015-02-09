@@ -43,3 +43,29 @@ dnsimple ('DELETE', '/domains/two.com', function (err, data) {
   console.log ('all good');
 });
 ```
+
+Import zone file
+----------------
+
+```js
+var fs = require ('fs');
+
+// Read the file from Bind9
+fs.readFile ('/etc/bind/db.two.com', function (err1, file) {
+  if (err1) { return console.log (err1); }
+  
+  // Create domain
+  dnsimple ('POST', '/domains', {domain: {name: 'two.com'}}, function (err2, dom) {
+    if (err2) { return console.log (err2); }
+    
+    // Import zone
+    var input = {zone_import: zone_data: file};
+    dnsimple ('POST', '/domains/two.com/zone_imports', input, function (err3, zone) {
+      if (err3) { return console.log (err3); }
+      
+      // Report
+      console.log (zone.zone_import);
+    });
+  });
+});
+```
