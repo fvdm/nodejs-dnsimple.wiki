@@ -65,7 +65,7 @@ fs.readFile ('/etc/bind/db.two.com', function (err1, file) {
     if (err2) { return console.log (err2); }
     
     // Import zone
-    var input = {zone_import: zone_data: file};
+    var input = {zone_import: {zone_data: file}};
     dnsimple ('POST', '/domains/two.com/zone_imports', input, function (err3, zone) {
       if (err3) { return console.log (err3); }
       
